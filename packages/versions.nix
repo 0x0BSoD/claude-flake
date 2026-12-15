@@ -1,18 +1,18 @@
 {
   code = {
-    version = "2.1.346";
+    version = "2.1.347";
     sources = {
       x86_64-linux = {
         platform = "linux-x64";
-        hash = "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY=";
+        hash = "sha256-Tk7qmUym62hKwWG4l+GHGqKG2QC1fNegqBPJbNw5T7k=";
       };
       aarch64-linux = {
         platform = "linux-arm64";
-        hash = "sha256-2l5aK4hsXRMizq638YcAf3+0O+1UIOVw2N5/E20vnvs=";
+        hash = "sha256-3kvDXbmLT+Cev7Iu9AWqL3E7b7UXiVQLgq+Q12XDSHQ=";
       };
       aarch64-darwin = {
         platform = "darwin-arm64";
-        hash = "sha256-ZfTztscy5CB9KuwzpWJC99VhdN5THHasesWvQC3GITY=";
+        hash = "sha256-Xcnaxd7eUmuMn8e4zO68PItzHwv3BbpZtWmJdBKJTlc=";
       };
     };
   };
