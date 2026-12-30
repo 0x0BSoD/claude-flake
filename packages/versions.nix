@@ -18,8 +18,8 @@
   };
 
   desktop = {
-    version = "20.3155.1";
-    build = "36341367c8cb1f07dc05a61b28902830e86018f4";
-    hash = "sha256-C5ts0FxQDVbFuyrEii/b0+EyBtfoV36z1JzvLacXvqQ=";
+    version = "20.10192.1";
+    build = "b81958af7ad0348194b33c2aca8125a96c00cdf9";
+    hash = "sha256-ffHh0CoF2BcJBrjMR5hhsE48CnARhkS4QfPZb3KB88c=";
   };
 }
